@@ -1,5 +1,5 @@
 # Adrian's Personal Website
 
-This is a personal website built using the Hack4Impact Starter Pack!
-Hi, I'm Adrian Jael Valenzuela, but my friends call me AJ. I'm passionate about building smart, scalable solutions that make a real impact. Whether it's competing in online coding competitions, grinding LeetCode, or exploring personal projects, I'm always building from the ground up.
+This is a personal website I built, drawing some inspiration from one of my favorite websites, https://www.lvmhprize.com/en
+
 [Visit it here!](https://adrian0427.github.io)
