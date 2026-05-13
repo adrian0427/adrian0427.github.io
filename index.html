@@ -1,38 +1,599 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <title>Adrian's Website</title>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Personal Website</title>
+    <title>Adrian Valenzuela</title>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <nav class="navbar"></nav>
-        <h1 class="logo">
-            <a href="index.html">personal website</a>
-            <ul class="nav-list">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="portfolio.html">Portfolio</a></li>
-                <li><a href="resume.html">Resume</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </h1>
-    <main>
-      <h1 cl>My Website</h1>
-      <div class="about">
-        <div class="about-image">
-            <img src="https://i.redd.it/bz6albgss1ia1.jpg" alt="a comically large chicken">
+    <!-- NAV -->
+    <nav class="site-nav">
+      <div class="nav-brand">Adrian Valenzuela</div>
+      <ul class="nav-links">
+        <li><a href="#home">Index</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-meta">
+        <a
+          href="https://github.com/adrian0427"
+          target="_blank"
+          aria-label="GitHub"
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"
+            />
+          </svg>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/adrian-valenzuela-883005291"
+          target="_blank"
+          aria-label="LinkedIn"
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+            />
+          </svg>
+        </a>
+      </div>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home">
+      <div class="hero-grid">
+        <div class="hero-image-wrap">
+          <span class="hero-index label">N° 01 — Portrait</span>
+          <div class="hero-image-clip">
+            <img src="headshot.jpeg" alt="Adrian Valenzuela" />
+          </div>
         </div>
-      <div class="about-text"></div>
-      <p>
-        Hey! My name is Adrian, a junior Software Engineering major at Cal Poly.
-        Welcome to my personal website. I'm passionate about building smart,
-        scalable solutions that make a real impact. Whether it's competing in
-        online coding competitions, grinding LeetCode, or exploring personal
-        projects, I'm always building from the ground up.!
-      </p>
-    </main>
-    <footer>© 2025 My Personal Website | All Rights Reserved</footer>
+        <div class="hero-text">
+          <div class="eyebrow label">N° 01 - About me</div>
+          <h1>Adrian<br /><em>Valenzuela.</em></h1>
+          <dl>
+            <div class="hero-meta">
+              <dt>Discipline</dt>
+              <dd>Software Engineering, B.S. — Cal Poly</dd>
+            </div>
+            <div class="hero-meta">
+              <dt>Currently</dt>
+              <dd>Incoming SWE Intern @ JPMorgan Chase</dd>
+            </div>
+            <div class="hero-meta">
+              <dt>Statement</dt>
+              <dd>
+                I'm a firm believer that talent is everywhere, but access isn't.
+                I want to help others from my community close that gap. I'm PSD:
+                a concept from Alan Greenberg that resonates with my journey as
+                a first-generation college student.
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section-wrap">
+      <span class="side-label">N° 02 — Experience</span>
+      <div class="section-header">
+        <span class="label">N° 02</span>
+        <h2>Experience.</h2>
+      </div>
+
+      <!-- Education -->
+      <div class="experience-group">
+        <div class="experience-group-title">
+          <span class="label">§ 01 — Formation</span>
+          <h3>Education</h3>
+        </div>
+        <div class="entry">
+          <span class="entry-date">Expected 2027</span>
+          <div>
+            <div class="entry-title">
+              California Polytechnic State University
+            </div>
+            <div class="entry-sub">San Luis Obispo, California</div>
+          </div>
+          <div class="entry-description">
+            Bachelor of Science - Software Engineering
+            <ul class="course-list">
+              <li>Data Structures</li>
+              <li>Object-Oriented Programming</li>
+              <li>Computer Organization</li>
+              <li>Discrete Structures</li>
+              <li>Design and Analysis of Algorithms</li>
+              <li>Systems Programming</li>
+              <li>Databases</li>
+              <li>Software Engineering I &amp; II</li>
+              <li>Individual Software Design and Development</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Leadership -->
+      <div class="experience-group">
+        <div class="experience-group-title">
+          <span class="label">§ 02 — Practice</span>
+          <h3>Leadership</h3>
+        </div>
+        <div class="entry">
+          <span class="entry-date">May 2, 2026</span>
+          <div>
+            <div class="entry-title">KiroHacks</div>
+            <div class="entry-sub">Developer — San Luis Obispo, CA</div>
+          </div>
+          <div class="entry-description">
+            Participated as a developer in a team of four, building AskBetter
+            within 12 hours. AskBetter analyzes conversation share links from
+            ChatGPT, Gemini, and Perplexity to break down prompting habits and
+            help users ask better questions.
+          </div>
+        </div>
+        <div class="entry">
+          <span class="entry-date">October 2025</span>
+          <div>
+            <div class="entry-title">JPMorgan Chase — Code for Good</div>
+            <div class="entry-sub">Developer — Plano, TX</div>
+          </div>
+          <div class="entry-description">
+            Chosen from thousands of applicants nationwide to attend JPMorgan
+            Chase's invitation-only Code for Good Hackathon. Built a full-stack
+            web application for Team IMPACT, Inc. within 24 hours using Figma,
+            React, Tailwind CSS, Supabase, and Express.js.
+          </div>
+        </div>
+        <div class="entry">
+          <span class="entry-date">August 2025 — Present</span>
+          <div>
+            <div class="entry-title">ColorStack</div>
+            <div class="entry-sub">Fellow — Remote</div>
+          </div>
+          <div class="entry-description">
+            Member of a national community of Black and Latinx computer science
+            students. Engaged in mentorship, technical interview prep, and
+            networking. Actively contributes through peer resume review, posting
+            job listings, and sharing resources to support underrepresented
+            students in computing.
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills -->
+      <div class="experience-group">
+        <div class="experience-group-title">
+          <span class="label">§ 03 — Instruments</span>
+          <h3>Skills</h3>
+        </div>
+        <div class="skills-group">
+          <span class="label">Languages</span>
+          <div class="tags">
+            <span class="tag">Java</span>
+            <span class="tag">Python</span>
+            <span class="tag">C++</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">C</span>
+            <span class="tag">SQL</span>
+          </div>
+        </div>
+        <div class="skills-group">
+          <span class="label">Frameworks</span>
+          <div class="tags">
+            <span class="tag">React</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express.js</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Flask</span>
+            <span class="tag">Matplotlib</span>
+          </div>
+        </div>
+        <div class="skills-group">
+          <span class="label">Tools</span>
+          <div class="tags">
+            <span class="tag">Git</span>
+            <span class="tag">Visual Studio Code</span>
+            <span class="tag">IntelliJ</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Jupyter Notebook</span>
+            <span class="tag">Supabase</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Honors & Awards -->
+      <div class="experience-group">
+        <div class="experience-group-title">
+          <span class="label">§ 04 — Recognition</span>
+          <h3>Honors &amp; Awards</h3>
+        </div>
+
+        <div class="entry">
+          <span class="entry-date">Apr 2026</span>
+          <div>
+            <div class="entry-title">
+              <a
+                href="https://www.linkedin.com/pulse/synthica-highlights-week-1-synthica-org-5uhff/"
+                target="_blank"
+                >Member of the Week</a
+              >
+            </div>
+            <div class="entry-sub">Inaugural Recipient — Synthica</div>
+          </div>
+          <div class="entry-description">
+            Selected as the first-ever Member of the Week for demonstrating
+            exceptional discipline and technical passion in quantitative
+            development. Recognized for aligning research initiatives with
+            Synthica's mission to push the boundaries of AI and software
+            engineering.
+          </div>
+        </div>
+
+        <div class="entry">
+          <span class="entry-date">Nov 2025</span>
+          <div>
+            <div class="entry-title">
+              <a href="https://www.firstgen.org/fellows2025" target="_blank"
+                >First Gen Fellow</a
+              >
+            </div>
+            <div class="entry-sub">First Gen Fund</div>
+          </div>
+          <div class="entry-description">
+            Selected as 1 of 50 fellows nationwide for the First Gen Fund, a
+            program recognizing high-potential first-generation college students
+            for academic excellence, leadership, and community impact.
+          </div>
+        </div>
+
+        <div class="entry">
+          <span class="entry-date">Aug 2022</span>
+          <div>
+            <div class="entry-title">
+              <a
+                href="https://www.cde.ca.gov/sp/ml/sealofbiliteracy.asp"
+                target="_blank"
+                >California State Seal of Biliteracy</a
+              >
+            </div>
+            <div class="entry-sub">Riverside County Office of Education</div>
+          </div>
+          <div class="entry-description">
+            Awarded to high school graduates who have attained a high level of
+            proficiency in speaking, reading, and writing in one or more
+            languages in addition to English.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section-wrap projects-section">
+      <span class="side-label">N° 03 — Projects</span>
+      <div class="section-header">
+        <span class="label">N° 03</span>
+        <h2>Projects.</h2>
+      </div>
+
+      <!-- Hint -->
+      <p class="spin-hint" id="spinHint">Click a card to pin it</p>
+
+      <!-- 3D Spinning Carousel -->
+      <div class="spin-stage" id="spinStage" aria-label="Projects carousel">
+        <!-- Background watermark text -->
+        <div class="spin-watermark" aria-hidden="true">Projects</div>
+
+        <div class="spin-scene" id="spinScene">
+          <!-- AskBetter -->
+          <div
+            class="spin-card"
+            data-index="0"
+            data-href="https://ask-better-kiro-hacks.vercel.app"
+            data-target="_blank"
+          >
+            <div class="spin-card-image spin-card-image--logo">
+              <img src="logo.png" alt="AskBetter logo" />
+            </div>
+            <div class="spin-card-body">
+              <div class="spin-card-meta">
+                <span>N° 01</span><span>AI Tool</span>
+              </div>
+              <div class="spin-card-title">AskBetter</div>
+              <p class="spin-card-desc">
+                Better questions, better answers. Analyzes your AI conversations
+                and breaks down your prompting habits.
+              </p>
+            </div>
+            <div class="spin-enter-btn" aria-hidden="true">
+              <span>Enter</span>
+              <svg
+                width="14"
+                height="11"
+                viewBox="0 0 16 12"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 12L8.6 10.55L12.15 7H0V5H12.15L8.6 1.45L10 0L16 6L10 12Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Umami -->
+          <div
+            class="spin-card spin-card--inactive"
+            data-index="1"
+            data-href=""
+          >
+            <div class="spin-card-image spin-card-image--logo">
+              <img src="umamiLogo.png" alt="Umami logo" />
+            </div>
+            <div class="spin-card-body">
+              <div class="spin-card-meta">
+                <span>N° 02</span><span>Web App</span>
+              </div>
+              <div class="spin-card-title">Umami</div>
+              <p class="spin-card-desc">
+                Community-based nutrition and review platform for Cal Poly
+                students across campus vendors.
+              </p>
+            </div>
+            <div class="spin-enter-btn spin-enter-btn--soon" aria-hidden="true">
+              <span>Deploying Soon</span>
+            </div>
+          </div>
+
+          <!-- MNIST -->
+          <div
+            class="spin-card"
+            data-index="2"
+            data-href="https://github.com/adrian0427/Recognizing-Handwritten-Digits/blob/main/MNISTData.ipynb"
+            data-target="_blank"
+          >
+            <div class="spin-card-image spin-card-image--code">
+              <div class="spin-code-preview">
+                <span><em>import</em> numpy <em>as</em> np</span>
+                <span><em>from</em> sklearn.linear_model</span>
+                <span>&nbsp;&nbsp;<em>import</em> LogisticRegression</span>
+                <span>&nbsp;</span>
+                <span>model = LogisticRegression()</span>
+                <span>model.fit(X_train, y_train)</span>
+              </div>
+            </div>
+            <div class="spin-card-body">
+              <div class="spin-card-meta">
+                <span>N° 03</span><span>ML</span>
+              </div>
+              <div class="spin-card-title">MNIST Classifier</div>
+              <p class="spin-card-desc">
+                Classifies handwritten digits using Logistic Regression.
+                Training, evaluation, and confusion matrix analysis.
+              </p>
+            </div>
+            <div class="spin-enter-btn" aria-hidden="true">
+              <span>Enter</span>
+              <svg
+                width="14"
+                height="11"
+                viewBox="0 0 16 12"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M10 12L8.6 10.55L12.15 7H0V5H12.15L8.6 1.45L10 0L16 6L10 12Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </div>
+          </div>
+
+          <!-- RIS Research -->
+          <div
+            class="spin-card spin-card--inactive"
+            data-index="3"
+            data-href=""
+          >
+            <div class="spin-card-image spin-card-image--code">
+              <div class="spin-code-preview">
+                <span><em>def</em> run_ris_analysis(</span>
+                <span>&nbsp;&nbsp;portfolio, target_irr</span>
+                <span>):</span>
+                <span>&nbsp;&nbsp;shocks = apply_scenario(</span>
+                <span>&nbsp;&nbsp;&nbsp;&nbsp;portfolio.assets)</span>
+                <span>&nbsp;&nbsp;<em>return</em> optimize(shocks)</span>
+              </div>
+            </div>
+            <div class="spin-card-body">
+              <div class="spin-card-meta">
+                <span>N° 04</span><span>Finance · Python</span>
+              </div>
+              <div class="spin-card-title">IRR Optimization Framework</div>
+              <p class="spin-card-desc">
+                Stress-testing and optimization tool for CRE portfolios. Models
+                asset-level assumptions, applies scenario shocks, and uses
+                RIS/C-TRS logic to analyze IRR sensitivity.
+              </p>
+            </div>
+            <div class="spin-enter-btn spin-enter-btn--soon" aria-hidden="true">
+              <span>Private Repo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-wrap">
+      <span class="side-label">N° 04 — Contact</span>
+      <div class="section-header">
+        <span class="label">N° 04</span>
+        <h2>Contact.</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-row">
+          <span class="label">Email</span>
+          <a class="contact-value" href="mailto:avalen81@calpoly.edu"
+            >avalen81@calpoly.edu</a
+          >
+        </div>
+        <div class="contact-row">
+          <span class="label">Github</span>
+          <a
+            class="contact-value"
+            href="https://github.com/adrian0427"
+            target="_blank"
+            >github.com/adrian0427</a
+          >
+        </div>
+        <div class="contact-row">
+          <span class="label">LinkedIn</span>
+          <a
+            class="contact-value"
+            href="https://www.linkedin.com/in/adrian-valenzuela-883005291"
+            target="_blank"
+            >linkedin.com/in/adrian-valenzuela</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <span>© Adrian Valenzuela — 2026</span>
+      <span>San Luis Obispo · California</span>
+    </footer>
+    <!-- Spinning Carousel JS -->
+    <script>
+      (function () {
+        const scene = document.getElementById("spinScene");
+        const cards = Array.from(scene.querySelectorAll(".spin-card"));
+        const hint = document.getElementById("spinHint");
+        const N = cards.length;
+        const RADIUS = 260; // px distance from center
+        const SPEED = 0.25; // degrees per frame
+        let angle = 0;
+        let rafId = null;
+        let pinned = null;
+
+        function positionCards(rot) {
+          cards.forEach((card, i) => {
+            const theta = (rot + (360 / N) * i) * (Math.PI / 180);
+            const x = Math.sin(theta) * RADIUS;
+            const z = Math.cos(theta) * RADIUS;
+            const rotY = -theta * (180 / Math.PI);
+            const depth = (z + RADIUS) / (2 * RADIUS); // 0..1
+            const scale = 0.75 + depth * 0.28;
+            const opacity = 0.4 + depth * 0.6;
+            const zIndex = Math.round(depth * 100);
+
+            card.style.transform = `translateX(${x}px) translateZ(${z}px) rotateY(${rotY}deg) scale(${scale})`;
+            card.style.opacity = opacity;
+            card.style.zIndex = zIndex;
+
+            // Show enter button only on the pinned front card
+            const enterBtn = card.querySelector(".spin-enter-btn");
+            if (enterBtn) {
+              const isFront = pinned === i;
+              enterBtn.classList.toggle("is-visible", isFront);
+            }
+          });
+        }
+
+        function spin() {
+          angle += SPEED;
+          positionCards(angle);
+          rafId = requestAnimationFrame(spin);
+        }
+
+        function getFrontAngle(i) {
+          // Angle that places card i at z = +RADIUS (front center)
+          return -(360 / N) * i;
+        }
+
+        function animateTo(targetAngle, onDone) {
+          cancelAnimationFrame(rafId);
+          let diff = (((targetAngle - angle) % 360) + 360) % 360;
+          if (diff > 180) diff -= 360;
+          const startAngle = angle;
+          const duration = 700;
+          const startTime = performance.now();
+
+          function step(now) {
+            const t = Math.min((now - startTime) / duration, 1);
+            const ease = t < 0.5 ? 2 * t * t : -1 + (4 - 2 * t) * t;
+            angle = startAngle + diff * ease;
+            positionCards(angle);
+            if (t < 1) {
+              rafId = requestAnimationFrame(step);
+            } else {
+              angle = startAngle + diff;
+              positionCards(angle);
+              if (onDone) onDone();
+            }
+          }
+          rafId = requestAnimationFrame(step);
+        }
+
+        function pinCard(i) {
+          if (pinned === i) {
+            // Unpin — resume spinning
+            pinned = null;
+            hint.textContent = "Click a card to pin it";
+            hint.classList.remove("spin-hint--pinned");
+            spin();
+            return;
+          }
+          pinned = i;
+          hint.textContent = "Click again to unpin";
+          hint.classList.add("spin-hint--pinned");
+          animateTo(getFrontAngle(i), () => {
+            positionCards(angle); // stay still
+          });
+        }
+
+        // Card click — pin/unpin
+        cards.forEach((card, i) => {
+          card.addEventListener("click", (e) => {
+            if (e.target.closest(".spin-enter-btn")) return;
+            pinCard(i);
+          });
+        });
+
+        // Enter button — navigate to project
+        cards.forEach((card) => {
+          const btn = card.querySelector(".spin-enter-btn");
+          if (!btn) return;
+          btn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const href = card.dataset.href;
+            const target = card.dataset.target || "_self";
+            if (href) window.open(href, target);
+          });
+        });
+
+        spin();
+      })();
+    </script>
   </body>
 </html>
